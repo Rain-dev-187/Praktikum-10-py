@@ -1,0 +1,17 @@
+[
+  {
+    "nama": "Mouse Wireless",
+    "harga": 150000,
+    "stok": 25
+  },
+  {
+    "nama": "Keyboard Mekanik",
+    "harga": 450000,
+    "stok": 12
+  },
+  {
+    "nama": "Headset Gaming",
+    "harga": 350000,
+    "stok": 15
+  }
+]

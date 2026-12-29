@@ -1,0 +1,12 @@
+2026-12-15 08:00:01 INFO Server dimulai pada port 8000
+2026-12-15 08:01:12 INFO Pengguna admin berhasil masuk
+2026-12-15 08:05:40 WARNING Penggunaan memori mencapai 80%
+2026-12-15 08:10:03 INFO Permintaan GET /dashboard berhasil
+2026-12-15 08:12:55 ERROR Koneksi database terputus
+2026-12-15 08:13:20 INFO Koneksi database tersambung kembali
+2026-12-15 08:20:31 WARNING Disk hampir penuh, tersisa 10%
+2026-12-15 08:25:47 ERROR Gagal mengirim email notifikasi
+2026-12-15 08:30:02 INFO Pencadangan data selesai
+2026-12-15 08:35:19 ERROR Halaman /laporan tidak ditemukan
+2026-12-15 08:40:44 INFO Pengguna admin keluar
+2026-12-15 08:45:10 WARNING Waktu respons melambat di atas 2 detik
