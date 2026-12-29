@@ -2,9 +2,9 @@
 
 ## File Processing dan Serialisasi Data
 
-- **Nama:** [ISI NAMA]
-- **NPM:** [ISI NPM]
-- **Kelas:** [ISI KELAS]
+- **Nama:** Ahmad Sahrul F
+- **NPM:** 20241320031
+- **Kelas:** A1
 - **Mata Kuliah:** Pemrograman Python
 - **Program Studi:** Sistem Informasi
 
@@ -180,16 +180,20 @@ Jalankan: `python soal_5_analisis_log.py`
 # Bukti Hasil Run
 
 ## Soal Praktik 1
-![Bukti Soal 1](bukti_praktikum_soal1.png)
+<img width="1280" height="694" alt="bukti_praktikum_soal1" src="https://github.com/user-attachments/assets/4b14120a-720e-42e8-a306-658154a290cf" />
+
 
 ## Soal Praktik 2
-![Bukti Soal 2](bukti_praktikum_soal2.png)
+<img width="1280" height="419" alt="bukti_praktikum_soal2" src="https://github.com/user-attachments/assets/33626b91-a27a-44e8-8dc5-670212ba688c" />
 
 ## Soal Praktik 3
-![Bukti Soal 3](bukti_praktikum_soal3.png)
+<img width="1280" height="914" alt="bukti_praktikum_soal3" src="https://github.com/user-attachments/assets/6d2d1644-c789-40f8-b686-8e7ea59e01e9" />
+
 
 ## Soal Praktik 4
-![Bukti Soal 4](bukti_praktikum_soal4.png)
+<img width="1280" height="584" alt="bukti_praktikum_soal4" src="https://github.com/user-attachments/assets/3f47d002-d689-458b-8e98-42071d0306a8" />
+
 
 ## Soal Praktik 5
-![Bukti Soal 5](bukti_praktikum_soal5.png)
+<img width="1280" height="391" alt="bukti_praktikum_soal5" src="https://github.com/user-attachments/assets/995feea5-156e-43ac-ba8f-47461db42110" />
+
